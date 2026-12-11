@@ -1,59 +1,42 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-
-
-    <script>
-    window.location.replace("https://meuveiculo-es.sef-az.online/");
-</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Prática de Teresópolis - Materiais de Construção e Artigos</title>
-    <meta name="description" content="Prática de Teresópolis: Materiais de Construção e Artigos. Tradição desde 1998. Qualidade, preço justo e atendimento especializado em Teresópolis - RJ.">
-    <!-- Font Awesome para Ícones -->
+    <meta name="description" content="Pesquisa Digital e Informacoes LTDA - Soluções em marketing digital, publicidade e pesquisa de mercado em Natal/RN. CNPJ 38.028.426/0001-26.">
+    <meta name="keywords" content="pesquisa digital, publicidade, marketing digital, Natal, Rio Grande do Norte, agência de publicidade">
+    <title>Pesquisa Digital | Soluções em Marketing e Publicidade</title>
+    <!-- Font Awesome para ícones -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- Header -->
+    <!-- Cabeçalho / Navegação -->
     <header id="header">
-        <div class="container header-content">
+        <div class="container header-container">
             <div class="logo">
-                <i class="fa-solid fa-trowel-bricks logo-icon"></i>
-                <div class="logo-text">
-                    <h1>Prática de Teresópolis</h1>
-                    <span>Materiais de Construção e Artigos</span>
-                </div>
+                <a href="#home">
+                    <i class="fas fa-chart-line logo-icon"></i>
+                    <div class="logo-text">
+                        <span class="logo-title">Pesquisa Digital</span>
+                        <span class="logo-subtitle">e Informações LTDA</span>
+                    </div>
+                </a>
             </div>
-            <nav class="desktop-nav">
-                <ul>
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#sobre">Sobre Nós</a></li>
-                    <li><a href="#produtos">Produtos</a></li>
-                    <li><a href="#informacoes">Informações</a></li>
-                    <li><a href="#contato">Contato</a></li>
+            <nav id="nav">
+                <ul id="nav-menu">
+                    <li><a href="#home"><i class="fas fa-home"></i> Início</a></li>
+                    <li><a href="#sobre"><i class="fas fa-building"></i> Sobre</a></li>
+                    <li><a href="#servicos"><i class="fas fa-cogs"></i> Serviços</a></li>
+                    <li><a href="#empresa"><i class="fas fa-info-circle"></i> Empresa</a></li>
+                    <li><a href="#contato"><i class="fas fa-envelope"></i> Contato</a></li>
+                    <li><a href="#politicas"><i class="fas fa-shield-alt"></i> Privacidade</a></li>
                 </ul>
             </nav>
-            <div class="header-actions">
-                <a href="https://wa.me/55217427624" target="_blank" class="btn-whatsapp">
-                    <i class="fa-brands fa-whatsapp"></i> Fale Conosco
-                </a>
-                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir Menu">
-                    <i class="fa-solid fa-bars"></i>
-                </button>
-            </div>
-        </div>
-        <!-- Menu Mobile -->
-        <div class="mobile-nav" id="mobileNav">
-            <ul>
-                <li><a href="#home" class="mobile-link">Home</a></li>
-                <li><a href="#sobre" class="mobile-link">Sobre Nós</a></li>
-                <li><a href="#produtos" class="mobile-link">Produtos</a></li>
-                <li><a href="#informacoes" class="mobile-link">Informações</a></li>
-                <li><a href="#contato" class="mobile-link">Contato</a></li>
-                <li><a href="#privacidade" class="mobile-link">Políticas de Privacidade</a></li>
-            </ul>
+            <button id="menu-toggle" class="menu-toggle" aria-label="Abrir menu">
+                <i class="fas fa-bars"></i>
+            </button>
         </div>
     </header>
 
@@ -61,132 +44,152 @@
     <section id="home" class="hero">
         <div class="container hero-content">
             <div class="hero-text">
-                <h2>Construindo Sonhos desde 1998</h2>
-                <p>Materiais de construção de alta qualidade, ferragens, tintas e muito mais. Tradição e confiança em Teresópolis.</p>
+                <h1>Impulsione seu Negócio com <span class="highlight">Estratégias Digitais</span></h1>
+                <p>Somos especialistas em publicidade, pesquisa de mercado e marketing digital. Transformamos dados em resultados reais para sua empresa em Natal e todo o Rio Grande do Norte.</p>
                 <div class="hero-buttons">
-                    <a href="#produtos" class="btn btn-primary">Ver Produtos <i class="fa-solid fa-arrow-right"></i></a>
-                    <a href="#contato" class="btn btn-secondary">Onde Estamos <i class="fa-solid fa-location-dot"></i></a>
+                    <a href="#servicos" class="btn btn-primary"><i class="fas fa-rocket"></i> Nossos Serviços</a>
+                    <a href="#contato" class="btn btn-secondary"><i class="fas fa-phone"></i> Fale Conosco</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <i class="fas fa-calendar-alt"></i>
+                        <span class="stat-number">2020</span>
+                        <span class="stat-label">Ano de Fundação</span>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span class="stat-number">Natal/RN</span>
+                        <span class="stat-label">Localização</span>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fas fa-briefcase"></i>
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Comprometimento</span>
+                    </div>
                 </div>
             </div>
             <div class="hero-image">
                 <div class="hero-icon-grid">
-                    <div class="hero-icon"><i class="fa-solid fa-hammer"></i></div>
-                    <div class="hero-icon"><i class="fa-solid fa-paint-roller"></i></div>
-                    <div class="hero-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
-                    <div class="hero-icon"><i class="fa-solid fa-trowel"></i></div>
+                    <div class="icon-card"><i class="fas fa-bullhorn"></i><span>Publicidade</span></div>
+                    <div class="icon-card"><i class="fas fa-chart-pie"></i><span>Pesquisa</span></div>
+                    <div class="icon-card"><i class="fas fa-laptop-code"></i><span>Digital</span></div>
+                    <div class="icon-card"><i class="fas fa-search-dollar"></i><span>SEO</span></div>
+                    <div class="icon-card"><i class="fas fa-users"></i><span>Social Media</span></div>
+                    <div class="icon-card"><i class="fas fa-envelope-open-text"></i><span>E-mail Mkt</span></div>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Sobre Section -->
-    <section id="sobre" class="section">
+    <section id="sobre" class="section section-light">
         <div class="container">
-            <div class="section-title">
-                <h2>Sobre Nós</h2>
-                <div class="underline"></div>
+            <div class="section-header">
+                <h2><i class="fas fa-building"></i> Sobre a Empresa</h2>
+                <p>Conheça um pouco mais sobre a Pesquisa Digital e Informações LTDA</p>
             </div>
             <div class="sobre-grid">
                 <div class="sobre-card">
-                    <i class="fa-solid fa-store"></i>
-                    <h3>Nossa História</h3>
-                    <p>Fundada em 19 de fevereiro de 1998, a Prática de Teresópolis é uma microempresa familiar que se tornou referência em materiais de construção na região.</p>
+                    <i class="fas fa-bullseye sobre-icon"></i>
+                    <h3>Nossa Missão</h3>
+                    <p>Oferecer soluções inovadoras em pesquisa digital e publicidade, ajudando empresas a alcançarem seus objetivos com estratégias baseadas em dados e criatividade.</p>
                 </div>
                 <div class="sobre-card">
-                    <i class="fa-solid fa-medal"></i>
-                    <h3>Qualidade Garantida</h3>
-                    <p>Trabalhamos com as melhores marcas do mercado para garantir que sua obra tenha a durabilidade e o acabamento que você merece.</p>
+                    <i class="fas fa-eye sobre-icon"></i>
+                    <h3>Nossa Visão</h3>
+                    <p>Ser referência em marketing digital e pesquisa de mercado no Rio Grande do Norte, reconhecida pela excelência e resultados entregues aos clientes.</p>
                 </div>
                 <div class="sobre-card">
-                    <i class="fa-solid fa-users"></i>
-                    <h3>Atendimento Especializado</h3>
-                    <p>Nossa equipe está pronta para ajudar você a escolher os materiais certos para cada etapa da sua construção ou reforma.</p>
+                    <i class="fas fa-handshake sobre-icon"></i>
+                    <h3>Nossos Valores</h3>
+                    <p>Ética, transparência, inovação, comprometimento com resultados e valorização das relações humanas em todos os projetos que desenvolvemos.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Produtos Section -->
-    <section id="produtos" class="section bg-light">
+    <!-- Serviços Section -->
+    <section id="servicos" class="section">
         <div class="container">
-            <div class="section-title">
-                <h2>Nossos Produtos</h2>
-                <div class="underline"></div>
-                <p class="subtitle">Tudo o que você precisa para sua obra em um só lugar</p>
+            <div class="section-header">
+                <h2><i class="fas fa-cogs"></i> Nossos Serviços</h2>
+                <p>Soluções completas para alavancar o seu negócio no ambiente digital</p>
             </div>
-            <div class="produtos-grid">
-                <div class="produto-card">
-                    <div class="produto-icon"><i class="fa-solid fa-cubes-stacked"></i></div>
-                    <h3>Materiais Básicos</h3>
-                    <p>Cimento, areia, brita, tijolos e blocos para a estrutura da sua obra.</p>
+            <div class="servicos-grid">
+                <div class="servico-card">
+                    <div class="servico-icon"><i class="fas fa-bullhorn"></i></div>
+                    <h3>Agências de Publicidade</h3>
+                    <p>Criação de campanhas publicitárias, gestão de mídia, planejamento estratégico e produção de conteúdo para todos os canais.</p>
                 </div>
-                <div class="produto-card">
-                    <div class="produto-icon"><i class="fa-solid fa-paint-roller"></i></div>
-                    <h3>Tintas e Acabamentos</h3>
-                    <p>Tintas, vernizes, massas corridas e texturas das melhores marcas.</p>
+                <div class="servico-card">
+                    <div class="servico-icon"><i class="fas fa-chart-bar"></i></div>
+                    <h3>Pesquisa de Mercado</h3>
+                    <p>Coleta e análise de dados, pesquisas de opinião e estudos de comportamento do consumidor para embasar decisões estratégicas.</p>
                 </div>
-                <div class="produto-card">
-                    <div class="produto-icon"><i class="fa-solid fa-wrench"></i></div>
-                    <h3>Ferragens e Ferramentas</h3>
-                    <p>Ferramentas manuais, elétricas, parafusos, pregos e acessórios.</p>
+                <div class="servico-card">
+                    <div class="servico-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3>Marketing Digital</h3>
+                    <p>Gestão de redes sociais, SEO, Google Ads, e-mail marketing e estratégias de conteúdo para aumentar sua presença online.</p>
                 </div>
-                <div class="produto-card">
-                    <div class="produto-icon"><i class="fa-solid fa-faucet"></i></div>
-                    <h3>Hidráulica</h3>
-                    <p>Tubos, conexões, caixas d'água, registros e tudo para sua instalação.</p>
+                <div class="servico-card">
+                    <div class="servico-icon"><i class="fas fa-database"></i></div>
+                    <h3>Análise de Dados</h3>
+                    <p>Dashboards, relatórios personalizados e insights que ajudam sua empresa a tomar decisões mais assertivas baseadas em dados.</p>
                 </div>
-                <div class="produto-card">
-                    <div class="produto-icon"><i class="fa-solid fa-bolt"></i></div>
-                    <h3>Elétrica</h3>
-                    <p>Fios, cabos, disjuntores, tomadas, interruptores e luminárias.</p>
+                <div class="servico-card">
+                    <div class="servico-icon"><i class="fas fa-mobile-alt"></i></div>
+                    <h3>Soluções Mobile</h3>
+                    <p>Desenvolvimento de estratégias para dispositivos móveis, incluindo apps, sites responsivos e campanhas mobile-first.</p>
                 </div>
-                <div class="produto-card">
-                    <div class="produto-icon"><i class="fa-solid fa-house-chimney"></i></div>
-                    <h3>Louças e Metais</h3>
-                    <p>Vasos sanitários, pias, torneiras, chuveiros e acessórios para banheiro.</p>
+                <div class="servico-card">
+                    <div class="servico-icon"><i class="fas fa-lightbulb"></i></div>
+                    <h3>Consultoria Estratégica</h3>
+                    <p>Consultoria personalizada para planejamento de marketing, posicionamento de marca e crescimento sustentável.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Informações Section -->
-    <section id="informacoes" class="section">
+    <!-- Empresa / Dados Section -->
+    <section id="empresa" class="section section-light">
         <div class="container">
-            <div class="section-title">
-                <h2>Informações da Empresa</h2>
-                <div class="underline"></div>
+            <div class="section-header">
+                <h2><i class="fas fa-info-circle"></i> Informações da Empresa</h2>
+                <p>Dados oficiais e registros da Pesquisa Digital e Informações LTDA</p>
             </div>
-            <div class="info-grid">
-                <div class="info-card">
-                    <h3><i class="fa-solid fa-building"></i> Dados Cadastrais</h3>
-                    <ul>
-                        <li><strong>Razão Social:</strong> Pratica de Teresopolis Mat. de Construcao e Art. LTDA</li>
-                        <li><strong>CNPJ:</strong> 02.530.399/0001-48</li>
-                        <li><strong>Inscrição Estadual RJ:</strong> 86.270.99-4</li>
-                        <li><strong>Data de Abertura:</strong> 19/02/1998</li>
-                        <li><strong>Porte:</strong> Micro Empresa</li>
-                        <li><strong>Natureza Jurídica:</strong> Sociedade Empresária Limitada</li>
+            <div class="empresa-grid">
+                <div class="empresa-card">
+                    <h3><i class="fas fa-file-alt"></i> Dados Cadastrais</h3>
+                    <ul class="info-list">
+                        <li><i class="fas fa-check-circle"></i> <strong>CNPJ:</strong> 38.028.426/0001-26</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>Razão Social:</strong> Pesquisa Digital e Informacoes LTDA</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>Nome Fantasia:</strong> Pesquisa Digital</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>Data de Abertura:</strong> 10/08/2020</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>Porte:</strong> Micro Empresa</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>Natureza Jurídica:</strong> Sociedade Empresária Limitada</li>
                     </ul>
                 </div>
-                <div class="info-card">
-                    <h3><i class="fa-solid fa-briefcase"></i> Atividade Principal</h3>
-                    <ul>
-                        <li><strong>CNAE:</strong> 47.44-0-05</li>
-                        <li><strong>Descrição:</strong> Comércio varejista de materiais de construção não especificados anteriormente</li>
+                <div class="empresa-card">
+                    <h3><i class="fas fa-map-marked-alt"></i> Localização</h3>
+                    <ul class="info-list">
+                        <li><i class="fas fa-map-pin"></i> <strong>Logradouro:</strong> Rua São José, 2182</li>
+                        <li><i class="fas fa-map-pin"></i> <strong>Complemento:</strong> Loja 2</li>
+                        <li><i class="fas fa-map-pin"></i> <strong>Bairro:</strong> Lagoa Nova</li>
+                        <li><i class="fas fa-map-pin"></i> <strong>CEP:</strong> 59063-150</li>
+                        <li><i class="fas fa-map-pin"></i> <strong>Município:</strong> Natal</li>
+                        <li><i class="fas fa-map-pin"></i> <strong>Estado:</strong> Rio Grande do Norte</li>
                     </ul>
-                    <div class="info-highlight">
-                        <i class="fa-solid fa-clock"></i>
-                        <p>Há mais de 28 anos servindo a comunidade de Teresópolis com dedicação e qualidade.</p>
-                    </div>
                 </div>
-                <div class="info-card">
-                    <h3><i class="fa-solid fa-location-dot"></i> Localização</h3>
-                    <ul>
-                        <li><strong>Logradouro:</strong> Rua Avelino Machado Bastos, 275</li>
-                        <li><strong>Bairro:</strong> Prata</li>
-                        <li><strong>CEP:</strong> 25976-120</li>
-                        <li><strong>Município:</strong> Teresópolis</li>
-                        <li><strong>Estado:</strong> Rio de Janeiro</li>
+                <div class="empresa-card">
+                    <h3><i class="fas fa-briefcase"></i> Atividade Principal</h3>
+                    <ul class="info-list">
+                        <li><i class="fas fa-check-circle"></i> <strong>CNAE:</strong> 73.11-4-00</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>Descrição:</strong> Agências de publicidade</li>
+                    </ul>
+                    <h3 style="margin-top: 20px;"><i class="fas fa-phone-alt"></i> Contatos</h3>
+                    <ul class="info-list">
+                        <li><i class="fas fa-envelope"></i> <strong>E-mail:</strong> cac.adm@hotmail.com</li>
+                        <li><i class="fas fa-phone"></i> <strong>Telefone:</strong> (84) 3611-2989</li>
                     </ul>
                 </div>
             </div>
@@ -194,162 +197,241 @@
     </section>
 
     <!-- Contato Section -->
-    <section id="contato" class="section bg-dark">
+    <section id="contato" class="section">
         <div class="container">
-            <div class="section-title light">
-                <h2>Entre em Contato</h2>
-                <div class="underline"></div>
-                <p class="subtitle">Estamos prontos para atender você</p>
+            <div class="section-header">
+                <h2><i class="fas fa-envelope"></i> Entre em Contato</h2>
+                <p>Estamos prontos para atender você e sua empresa</p>
             </div>
             <div class="contato-grid">
-                <div class="contato-card">
-                    <i class="fa-solid fa-phone"></i>
-                    <h3>Telefone / WhatsApp</h3>
-                    <p>(21) 7427-624</p>
-                    <a href="https://wa.me/55217427624" target="_blank" class="btn btn-whatsapp-sm">
-                        <i class="fa-brands fa-whatsapp"></i> Chamar no WhatsApp
-                    </a>
+                <div class="contato-info">
+                    <div class="contato-item">
+                        <div class="contato-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4>Endereço</h4>
+                            <p>Rua São José, 2182 - Loja 2<br>Lagoa Nova, Natal/RN<br>CEP: 59063-150</p>
+                        </div>
+                    </div>
+                    <div class="contato-item">
+                        <div class="contato-icon"><i class="fas fa-phone-alt"></i></div>
+                        <div>
+                            <h4>Telefone</h4>
+                            <p>(84) 3611-2989</p>
+                        </div>
+                    </div>
+                    <div class="contato-item">
+                        <div class="contato-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>E-mail</h4>
+                            <p>cac.adm@hotmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contato-item">
+                        <div class="contato-icon"><i class="fas fa-clock"></i></div>
+                        <div>
+                            <h4>Horário de Atendimento</h4>
+                            <p>Segunda a Sexta: 08h às 18h</p>
+                        </div>
+                    </div>
                 </div>
-                <div class="contato-card">
-                    <i class="fa-solid fa-map-location-dot"></i>
-                    <h3>Endereço</h3>
-                    <p>Rua Avelino Machado Bastos, 275<br>Prata, Teresópolis - RJ<br>CEP: 25976-120</p>
-                    <a href="https://www.google.com/maps/search/?api=1&query=Rua+Avelino+Machado+Bastos+275+Teresopolis+RJ" target="_blank" class="btn btn-outline-light-sm">
-                        <i class="fa-solid fa-directions"></i> Ver no Mapa
-                    </a>
-                </div>
-                <div class="contato-card">
-                    <i class="fa-solid fa-clock"></i>
-                    <h3>Horário de Funcionamento</h3>
-                    <p>Segunda a Sexta: 08:00 - 18:00<br>Sábado: 08:00 - 13:00<br>Domingo: Fechado</p>
-                </div>
+                <form class="contato-form" id="form-contato">
+                    <div class="form-group">
+                        <label for="nome"><i class="fas fa-user"></i> Nome Completo</label>
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email"><i class="fas fa-envelope"></i> E-mail</label>
+                        <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="telefone"><i class="fas fa-phone"></i> Telefone</label>
+                        <input type="tel" id="telefone" name="telefone" placeholder="(84) 99999-9999">
+                    </div>
+                    <div class="form-group">
+                        <label for="assunto"><i class="fas fa-tag"></i> Assunto</label>
+                        <input type="text" id="assunto" name="assunto" placeholder="Assunto da mensagem" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensagem"><i class="fas fa-comment"></i> Mensagem</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full"><i class="fas fa-paper-plane"></i> Enviar Mensagem</button>
+                    <div id="form-feedback" class="form-feedback"></div>
+                </form>
             </div>
         </div>
     </section>
 
     <!-- Políticas de Privacidade Section -->
-    <section id="privacidade" class="section bg-light">
+    <section id="politicas" class="section section-light">
         <div class="container">
-            <div class="section-title">
-                <h2>Políticas de Privacidade</h2>
-                <div class="underline"></div>
+            <div class="section-header">
+                <h2><i class="fas fa-shield-alt"></i> Política de Privacidade</h2>
+                <p>Transparência e segurança no tratamento dos seus dados</p>
             </div>
-            <div class="privacidade-content">
-                <p class="last-update"><strong>Última atualização:</strong> 10 de Dezembro de 2026</p>
+            <div class="politicas-content">
+                <div class="politica-block">
+                    <h3><i class="fas fa-calendar-check"></i> 1. Introdução</h3>
+                    <p>A <strong>Pesquisa Digital e Informações LTDA</strong>, inscrita no CNPJ sob o nº <strong>38.028.426/0001-26</strong>, com sede na Rua São José, 2182, Loja 2, Bairro Lagoa Nova, CEP 59063-150, na cidade de Natal, Estado do Rio Grande do Norte, valoriza a privacidade e a segurança dos dados pessoais de seus clientes, visitantes e usuários do site.</p>
+                    <p>Esta Política de Privacidade tem como objetivo informar de forma clara e transparente como coletamos, utilizamos, armazenamos, compartilhamos e protegemos as informações pessoais fornecidas por você, em conformidade com a <strong>Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018 - LGPD)</strong> e demais legislações aplicáveis.</p>
+                    <p>Ao acessar e utilizar nosso site, você declara ter lido, compreendido e concordado com os termos desta Política de Privacidade. Caso não concorde com qualquer disposição, recomendamos que não utilize nossos serviços.</p>
+                </div>
 
-                <h3>1. Introdução</h3>
-                <p>A <strong>Prática de Teresópolis Materiais de Construção e Artigos LTDA</strong>, inscrita no CNPJ sob o nº 02.530.399/0001-48, com sede na Rua Avelino Machado Bastos, 275, Bairro Prata, Teresópolis/RJ, CEP 25976-120, valoriza a privacidade e a segurança dos dados pessoais de seus clientes, parceiros e visitantes do site. Esta Política de Privacidade descreve como coletamos, usamos, armazenamos e protegemos suas informações, em conformidade com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018 - LGPD) e com as políticas do Google Ads.</p>
+                <div class="politica-block">
+                    <h3><i class="fas fa-database"></i> 2. Dados Pessoais Coletados</h3>
+                    <p>Coletamos apenas os dados necessários para a prestação de nossos serviços e para a melhoria da sua experiência em nosso site. Os dados podem ser coletados das seguintes formas:</p>
+                    <ul>
+                        <li><strong>Dados fornecidos por você:</strong> nome completo, e-mail, telefone, empresa, cargo e mensagens enviadas por meio de nossos formulários de contato.</li>
+                        <li><strong>Dados de navegação:</strong> endereço IP, tipo de navegador, dispositivo utilizado, páginas visitadas, tempo de permanência, data e hora de acesso.</li>
+                        <li><strong>Cookies e tecnologias similares:</strong> utilizamos cookies para melhorar a funcionalidade do site, personalizar conteúdo e analisar o tráfego.</li>
+                    </ul>
+                </div>
 
-                <h3>2. Coleta de Informações</h3>
-                <p>Podemos coletar as seguintes categorias de informações:</p>
-                <ul>
-                    <li><strong>Informações fornecidas por você:</strong> Nome, e-mail, telefone, endereço e mensagens enviadas por meio de nossos canais de contato (WhatsApp, formulários ou e-mail).</li>
-                    <li><strong>Informações de navegação:</strong> Endereço IP, tipo de navegador, páginas visitadas, tempo de permanência e dados de interação com o site, coletados por meio de cookies e tecnologias similares.</li>
-                    <li><strong>Informações de publicidade:</strong> Dados coletados por ferramentas de terceiros, como o Google Ads, para mensurar a eficácia de nossas campanhas e personalizar anúncios.</li>
-                </ul>
+                <div class="politica-block">
+                    <h3><i class="fas fa-bullseye"></i> 3. Finalidade do Tratamento dos Dados</h3>
+                    <p>Os dados pessoais coletados são utilizados para as seguintes finalidades:</p>
+                    <ul>
+                        <li>Responder a solicitações, dúvidas e mensagens enviadas por meio dos canais de contato;</li>
+                        <li>Fornecer orçamentos e propostas comerciais relacionadas aos nossos serviços;</li>
+                        <li>Enviar comunicações informativas, promocionais e de marketing, mediante consentimento;</li>
+                        <li>Melhorar a experiência de navegação e personalizar o conteúdo do site;</li>
+                        <li>Cumprir obrigações legais e regulatórias aplicáveis;</li>
+                        <li>Realizar análises estatísticas e de desempenho para aprimoramento dos serviços.</li>
+                    </ul>
+                </div>
 
-                <h3>3. Uso das Informações</h3>
-                <p>As informações coletadas são utilizadas para as seguintes finalidades:</p>
-                <ul>
-                    <li>Responder a solicitações, dúvidas e orçamentos;</li>
-                    <li>Melhorar a experiência de navegação e os serviços oferecidos;</li>
-                    <li>Enviar comunicações promocionais e informativas (com consentimento);</li>
-                    <li>Cumprir obrigações legais e regulatórias;</li>
-                    <li>Realizar análises estatísticas e de desempenho de campanhas publicitárias, incluindo o Google Ads.</li>
-                </ul>
+                <div class="politica-block">
+                    <h3><i class="fas fa-lock"></i> 4. Base Legal para o Tratamento</h3>
+                    <p>O tratamento de dados pessoais realizado pela Pesquisa Digital é fundamentado nas seguintes bases legais previstas na LGPD:</p>
+                    <ul>
+                        <li><strong>Consentimento:</strong> quando você autoriza expressamente a coleta e o uso de seus dados;</li>
+                        <li><strong>Execução de contrato:</strong> quando necessário para a prestação dos serviços contratados;</li>
+                        <li><strong>Legítimo interesse:</strong> para finalidades relacionadas ao desenvolvimento de nossas atividades, sempre respeitando seus direitos;</li>
+                        <li><strong>Cumprimento de obrigação legal:</strong> quando exigido por lei ou autoridade competente.</li>
+                    </ul>
+                </div>
 
-                <h3>4. Cookies e Tecnologias de Rastreamento</h3>
-                <p>Nosso site utiliza cookies para melhorar sua experiência. Cookies são pequenos arquivos de texto armazenados no seu dispositivo que ajudam a lembrar preferências e a entender como você interage com o site. Utilizamos:</p>
-                <ul>
-                    <li><strong>Cookies essenciais:</strong> Necessários para o funcionamento básico do site;</li>
-                    <li><strong>Cookies analíticos:</strong> Para entender o comportamento dos visitantes e melhorar o site (ex.: Google Analytics);</li>
-                    <li><strong>Cookies de publicidade:</strong> Utilizados pelo Google Ads para exibir anúncios relevantes com base em seus interesses.</li>
-                </ul>
-                <p>Você pode gerenciar ou desativar os cookies nas configurações do seu navegador. No entanto, a desativação de alguns cookies pode afetar a funcionalidade do site.</p>
+                <div class="politica-block">
+                    <h3><i class="fas fa-share-alt"></i> 5. Compartilhamento de Dados</h3>
+                    <p>A Pesquisa Digital não vende, aluga ou comercializa dados pessoais de seus usuários. O compartilhamento de dados pode ocorrer apenas nas seguintes hipóteses:</p>
+                    <ul>
+                        <li>Com prestadores de serviços que auxiliam na operação do site e das atividades da empresa, sempre mediante contratos que garantam a confidencialidade;</li>
+                        <li>Para cumprimento de determinação judicial ou requisição de autoridade administrativa competente;</li>
+                        <li>Com o consentimento expresso do titular dos dados.</li>
+                    </ul>
+                </div>
 
-                <h3>5. Compartilhamento de Dados</h3>
-                <p>Não vendemos, alugamos ou comercializamos seus dados pessoais. Podemos compartilhar informações com:</p>
-                <ul>
-                    <li><strong>Prestadores de serviços:</strong> Empresas que auxiliam na operação do site e na execução de campanhas de marketing (ex.: Google);</li>
-                    <li><strong>Autoridades legais:</strong> Quando exigido por lei ou para proteger nossos direitos.</li>
-                </ul>
+                <div class="politica-block">
+                    <h3><i class="fas fa-clock"></i> 6. Armazenamento e Prazo de Retenção</h3>
+                    <p>Os dados pessoais são armazenados em ambientes seguros e controlados, pelo tempo necessário ao cumprimento das finalidades para as quais foram coletados, ou conforme exigido por lei. Após o término do prazo de retenção, os dados serão anonimizados ou eliminados de forma segura.</p>
+                </div>
 
-                <h3>6. Segurança dos Dados</h3>
-                <p>Adotamos medidas técnicas e administrativas para proteger seus dados contra acessos não autorizados, perda, alteração ou destruição. No entanto, nenhum sistema é 100% seguro, e recomendamos que você também adote práticas seguras ao navegar na internet.</p>
+                <div class="politica-block">
+                    <h3><i class="fas fa-user-shield"></i> 7. Direitos do Titular dos Dados</h3>
+                    <p>Em conformidade com a LGPD, você tem os seguintes direitos em relação aos seus dados pessoais:</p>
+                    <ul>
+                        <li>Confirmação da existência de tratamento de seus dados;</li>
+                        <li>Acesso aos dados pessoais coletados;</li>
+                        <li>Correção de dados incompletos, inexatos ou desatualizados;</li>
+                        <li>Anonimização, bloqueio ou eliminação de dados desnecessários ou excessivos;</li>
+                        <li>Portabilidade dos dados a outro fornecedor de serviço;</li>
+                        <li>Eliminação dos dados tratados com base no consentimento;</li>
+                        <li>Informação sobre entidades públicas e privadas com as quais compartilhamos dados;</li>
+                        <li>Revogação do consentimento a qualquer momento;</li>
+                        <li>Oposição ao tratamento realizado com fundamento em outras bases legais.</li>
+                    </ul>
+                    <p>Para exercer qualquer um desses direitos, entre em contato conosco por meio do e-mail <strong>cac.adm@hotmail.com</strong>.</p>
+                </div>
 
-                <h3>7. Seus Direitos (LGPD)</h3>
-                <p>De acordo com a LGPD, você tem o direito de:</p>
-                <ul>
-                    <li>Confirmar a existência de tratamento de seus dados;</li>
-                    <li>Acessar seus dados;</li>
-                    <li>Corrigir dados incompletos ou desatualizados;</li>
-                    <li>Solicitar a anonimização, bloqueio ou eliminação de dados desnecessários;</li>
-                    <li>Revogar o consentimento a qualquer momento;</li>
-                    <li>Solicitar a portabilidade dos dados a outro fornecedor.</li>
-                </ul>
-                <p>Para exercer seus direitos, entre em contato conosco pelo telefone (21) 7427-624 ou pelo WhatsApp.</p>
+                <div class="politica-block">
+                    <h3><i class="fas fa-cookie-bite"></i> 8. Cookies e Tecnologias Similares</h3>
+                    <p>Utilizamos cookies para melhorar sua experiência em nosso site. Cookies são pequenos arquivos de texto armazenados no seu dispositivo que permitem reconhecer seu navegador e personalizar o conteúdo. Você pode configurar seu navegador para recusar cookies, porém isso pode afetar a funcionalidade do site.</p>
+                    <p>Os cookies utilizados podem ser classificados em:</p>
+                    <ul>
+                        <li><strong>Essenciais:</strong> necessários para o funcionamento básico do site;</li>
+                        <li><strong>Analíticos:</strong> utilizados para medir e analisar o tráfego do site;</li>
+                        <li><strong>Marketing:</strong> utilizados para personalizar anúncios e campanhas.</li>
+                    </ul>
+                </div>
 
-                <h3>8. Google Ads e Publicidade</h3>
-                <p>Utilizamos o Google Ads para divulgar nossos produtos e serviços. O Google pode usar cookies para exibir anúncios com base em suas visitas anteriores ao nosso site e a outros sites. Você pode desativar a publicidade personalizada acessando as <a href="https://adssettings.google.com" target="_blank" rel="noopener">Configurações de Anúncios do Google</a>.</p>
+                <div class="politica-block">
+                    <h3><i class="fas fa-shield-virus"></i> 9. Segurança da Informação</h3>
+                    <p>Adotamos medidas técnicas e administrativas adequadas para proteger os dados pessoais contra acessos não autorizados, perda, destruição, alteração, comunicação ou qualquer forma de tratamento inadequado. Entre as medidas adotadas estão o uso de conexões seguras (HTTPS), controles de acesso e políticas internas de segurança da informação.</p>
+                </div>
 
-                <h3>9. Alterações nesta Política</h3>
-                <p>Esta Política de Privacidade pode ser atualizada periodicamente. Recomendamos que você a revise regularmente. A data da última atualização será sempre indicada no início deste documento.</p>
+                <div class="politica-block">
+                    <h3><i class="fas fa-child"></i> 10. Dados de Menores de Idade</h3>
+                    <p>Nossos serviços não são direcionados a menores de 18 anos. Não coletamos intencionalmente dados pessoais de crianças ou adolescentes sem o consentimento expresso dos pais ou responsáveis legais. Caso identifiquemos tal situação, os dados serão imediatamente eliminados.</p>
+                </div>
 
-                <h3>10. Contato</h3>
-                <p>Em caso de dúvidas sobre esta Política de Privacidade ou sobre o tratamento de seus dados, entre em contato:</p>
-                <ul>
-                    <li><strong>Empresa:</strong> Prática de Teresópolis Materiais de Construção e Artigos LTDA</li>
-                    <li><strong>Endereço:</strong> Rua Avelino Machado Bastos, 275 - Prata, Teresópolis/RJ - CEP 25976-120</li>
-                    <li><strong>Telefone/WhatsApp:</strong> (21) 7427-624</li>
-                </ul>
+                <div class="politica-block">
+                    <h3><i class="fas fa-sync-alt"></i> 11. Alterações nesta Política</h3>
+                    <p>A Pesquisa Digital reserva-se o direito de atualizar esta Política de Privacidade a qualquer momento, para refletir mudanças em nossas práticas ou em requisitos legais. Recomendamos que você revise periodicamente esta página para se manter informado. O uso contínuo do site após eventuais alterações implica concordância com os novos termos.</p>
+                </div>
+
+                <div class="politica-block">
+                    <h3><i class="fas fa-gavel"></i> 12. Legislação Aplicável e Foro</h3>
+                    <p>Esta Política de Privacidade é regida pelas leis da República Federativa do Brasil, em especial pela Lei Geral de Proteção de Dados (Lei nº 13.709/2018). Fica eleito o foro da Comarca de Natal, Estado do Rio Grande do Norte, para dirimir quaisquer questões decorrentes desta política.</p>
+                </div>
+
+                <div class="politica-block">
+                    <h3><i class="fas fa-address-card"></i> 13. Contato do Controlador</h3>
+                    <p>Para esclarecimentos, dúvidas ou exercício de direitos relacionados aos seus dados pessoais, entre em contato com o controlador:</p>
+                    <ul>
+                        <li><strong>Empresa:</strong> Pesquisa Digital e Informações LTDA</li>
+                        <li><strong>CNPJ:</strong> 38.028.426/0001-26</li>
+                        <li><strong>Endereço:</strong> Rua São José, 2182, Loja 2, Lagoa Nova, Natal/RN, CEP 59063-150</li>
+                        <li><strong>E-mail:</strong> cac.adm@hotmail.com</li>
+                        <li><strong>Telefone:</strong> (84) 3611-2989</li>
+                    </ul>
+                    <p class="politica-data"><em>Última atualização: 11 de dezembro de 2026.</em></p>
+                </div>
             </div>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer>
-        <div class="container footer-content">
-            <div class="footer-col">
-                <div class="logo">
-                    <i class="fa-solid fa-trowel-bricks logo-icon"></i>
-                    <div class="logo-text">
-                        <h4>Prática de Teresópolis</h4>
-                        <span>Materiais de Construção</span>
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-chart-line"></i>
+                        <span>Pesquisa Digital</span>
                     </div>
+                    <p>Soluções em pesquisa digital, publicidade e marketing para empresas que buscam crescimento sustentável e resultados reais.</p>
                 </div>
-                <p>Construindo sonhos e reformando espaços com qualidade desde 1998.</p>
+                <div class="footer-col">
+                    <h4><i class="fas fa-link"></i> Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#home"><i class="fas fa-chevron-right"></i> Início</a></li>
+                        <li><a href="#sobre"><i class="fas fa-chevron-right"></i> Sobre</a></li>
+                        <li><a href="#servicos"><i class="fas fa-chevron-right"></i> Serviços</a></li>
+                        <li><a href="#empresa"><i class="fas fa-chevron-right"></i> Empresa</a></li>
+                        <li><a href="#contato"><i class="fas fa-chevron-right"></i> Contato</a></li>
+                        <li><a href="#politicas"><i class="fas fa-chevron-right"></i> Privacidade</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4><i class="fas fa-address-book"></i> Contato</h4>
+                    <ul class="footer-contato">
+                        <li><i class="fas fa-map-marker-alt"></i> Rua São José, 2182 - Loja 2<br>Lagoa Nova, Natal/RN</li>
+                        <li><i class="fas fa-phone"></i> (84) 3611-2989</li>
+                        <li><i class="fas fa-envelope"></i> cac.adm@hotmail.com</li>
+                        <li><i class="fas fa-id-card"></i> CNPJ: 38.028.426/0001-26</li>
+                    </ul>
+                </div>
             </div>
-            <div class="footer-col">
-                <h4>Links Rápidos</h4>
-                <ul>
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#sobre">Sobre Nós</a></li>
-                    <li><a href="#produtos">Produtos</a></li>
-                    <li><a href="#informacoes">Informações</a></li>
-                    <li><a href="#contato">Contato</a></li>
-                    <li><a href="#privacidade">Políticas de Privacidade</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4>Contato</h4>
-                <ul class="footer-contato">
-                    <li><i class="fa-solid fa-phone"></i> (21) 7427-624</li>
-                    <li><i class="fa-brands fa-whatsapp"></i> (21) 7427-624</li>
-                    <li><i class="fa-solid fa-location-dot"></i> Rua Avelino Machado Bastos, 275 - Prata, Teresópolis/RJ</li>
-                    <li><i class="fa-solid fa-building"></i> CNPJ: 02.530.399/0001-48</li>
-                </ul>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <div class="container">
-                <p>&copy; 2026 Prática de Teresópolis Materiais de Construção e Artigos LTDA. Todos os direitos reservados.</p>
+            <div class="footer-bottom">
+                <p>&copy; <span id="ano-atual"></span> Pesquisa Digital e Informacoes LTDA. Todos os direitos reservados.</p>
+                <p>CNPJ: 38.028.426/0001-26 | Natal/RN</p>
             </div>
         </div>
     </footer>
 
-    <!-- Botão WhatsApp Flutuante -->
-    <a href="https://wa.me/55217427624" target="_blank" class="whatsapp-float" aria-label="Fale conosco no WhatsApp">
-        <i class="fa-brands fa-whatsapp"></i>
+    <!-- Botão Voltar ao Topo -->
+    <a href="#home" id="back-to-top" class="back-to-top" aria-label="Voltar ao topo">
+        <i class="fas fa-arrow-up"></i>
     </a>
 
     <script src="script.js"></script>
